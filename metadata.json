@@ -1,0 +1,6 @@
+{
+  "name": "KINETIX Streetwear",
+  "description": "Modern multi-brand streetwear and sportswear clothing store featuring Nike, Adidas, Puma, and Under Armour.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
